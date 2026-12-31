@@ -1,0 +1,7 @@
+# Keep local release staging out of the website repository.
+/release/
+
+# Local and OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

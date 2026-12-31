@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nekochan666.github.io/cite-nodes/sitemap.xml

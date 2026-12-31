@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Releases - Cite Nodes</title>
+  <meta name="description" content="Download the latest Cite Nodes Early Access build for Windows, verify its SHA-256 checksum, read install notes and browse the version history.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0d0e1c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Releases - Cite Nodes">
+  <meta property="og:description" content="Download the latest Cite Nodes Early Access build for Windows, verify its checksum and read the version history.">
+  <meta property="og:url" content="https://nekochan666.github.io/cite-nodes/releases.html">
+  <meta property="og:image" content="https://nekochan666.github.io/cite-nodes/assets/img/screenshots/canvas.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/img/icon.png">
+  <link rel="apple-touch-icon" href="assets/img/icon.png">
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      var key = 'cite-nodes-theme';
+      var theme = null;
+      try { theme = localStorage.getItem(key); } catch (error) { theme = null; }
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <script src="assets/js/site-config.js" defer></script>
+  <script src="assets/js/releases-data.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Cite Nodes home">
+        <img src="assets/img/icon.png" width="34" height="34" alt="">
+        <span class="brand-text">
+          <span class="brand-name">Cite Nodes</span>
+          <span class="brand-sub">local-first research</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html#why">Why Cite Nodes</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#tour">Tour</a>
+        <a href="index.html#download">Download</a>
+        <a href="releases.html" aria-current="page">Releases</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/>
+            <path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+          </svg>
+        </button>
+        <a class="btn btn-primary btn-sm header-cta" href="https://github.com/Nekochan666/cite-updater/releases/latest/download/Cite-Nodes-0.1.0-x64.exe" data-download-latest rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
+          </svg>
+          Download
+        </a>
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">Releases</p>
+        <h1 id="page-title">Download and version history</h1>
+        <p>
+          Every Cite Nodes Early Access build for Windows is published here with its checksum and release notes.
+          Pick the latest installer, or step back through earlier versions.
+        </p>
+      </div>
+    </section>
+
+    <section class="releases-section" id="download" aria-labelledby="latest-title">
+      <div class="container">
+        <noscript>
+          <p class="noscript-note">
+            JavaScript is off, so this page is showing the release notes as a static snapshot. The download and
+            GitHub links below still work. Check the SHA-256 value on GitHub Releases if a newer build has been
+            published since this page was last updated.
+          </p>
+        </noscript>
+
+        <article class="release-latest" aria-labelledby="latest-title">
+          <div class="release-main">
+            <div class="release-meta">
+              <span class="pill pill-version">Cite Nodes <span data-latest-version>v0.1.0</span></span>
+              <span class="pill pill-latest">Latest</span>
+              <span class="pill">Early Access</span>
+            </div>
+            <h2 id="latest-title" data-latest-title>First Early Access build</h2>
+            <p class="release-notes" data-latest-notes>
+              The first public Early Access build for Windows 10/11 x64, updated with the redesigned Heatmap:
+              metric lenses, a daily reading-goal overlay, event markers, a summary strip, richer day
+              details, a local digest with Markdown export and a theme-aware Reading rhythm by weekday
+              chart. Its layout keeps both columns and Activity insights aligned for every selected date,
+              with a steady Day details height and a weekday grid that fits the panel without shifting or
+              clipping. Paper keywords are read from the PDF, enriched from OpenAlex with Crossref subject
+              labels as a fallback, and derived from the title and abstract when none are authored; they
+              appear as read-only default keyword chips separate from your own editable tags in a
+              different colour. The installer is signed with a self-signed certificate, not a publicly
+              trusted one, so Windows may still show an "Unknown publisher" prompt. Automatic updates check
+              the GitHub Releases feed, but a downloaded update may fail publisher verification because
+              Windows does not trust the self-signed certificate by default. New versions are always listed
+              on this page and on GitHub Releases.
+            </p>
+
+            <ul class="release-highlights" id="latest-highlights">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>Local-first library with PDF, Word, Markdown, text, HTML, ODT and EPUB import</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>In-app PDF reader with highlights, per-highlight notes and undo</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>Markdown notes with wikilinks, KaTeX maths, mhchem chemistry and live citation blocks</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>Infinite mindmap canvas and a force-directed citation graph</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>CSL citation engine with 19 bundled styles and BibTeX, RIS, CSL-JSON, DOCX and ODT export</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>Native Cite Nodes ribbon in Windows desktop Word, installed on first launch</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>Local research assistant with on-device chat and search-embedding models downloaded together</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>Full-text search, smart filters, collections, tags and multi-library support</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>Paper keywords from PDFs and DOI metadata kept separate from your own tags and shown in a different colour</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>Heatmap with metric lenses, daily reading-goal overlay, event markers and a summary strip</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>Theme-aware Reading rhythm by weekday chart, fixed day-detail height and a weekday grid that stays aligned when you pick any date</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>Better Heatmap day details and a local digest you can copy or export as Markdown</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>Activity insights and timed active-recall challenges prepared on your device</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>15 themes, custom accent colours and a resizable, hideable workspace</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 6.9"/></svg>
+                <span>Device-bound 15-day trial with offline licence activation</span>
+              </li>
+            </ul>
+
+            <div class="download-actions">
+              <a class="btn btn-primary btn-lg" href="https://github.com/Nekochan666/cite-updater/releases/latest/download/Cite-Nodes-0.1.0-x64.exe" data-download-latest rel="noopener">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
+                </svg>
+                Download installer
+                <span class="btn-meta"><span data-latest-size>171 MB</span></span>
+              </a>
+              <a class="btn btn-ghost btn-lg" href="https://github.com/Nekochan666/cite-updater/releases/latest" data-latest-link target="_blank" rel="noopener noreferrer">
+                View release on GitHub
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="checksum-box">
+              <span class="checksum-label">SHA-256</span>
+              <code class="checksum-value" id="release-sha256" data-latest-sha256>91ff45ce57c75799dac8b213246c60d109e412266bd03a7ba62b3e44c6d6a110</code>
+              <button class="copy-btn" type="button" data-copy="#release-sha256" aria-label="Copy SHA-256 checksum">
+                <svg class="copy-icon-copy" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>
+                </svg>
+                <svg class="copy-icon-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" hidden>
+                  <path d="m5 12.5 4.2 4.2L19 6.9"/>
+                </svg>
+                <span class="copy-label">Copy</span>
+              </button>
+            </div>
+            <p class="fine-print">
+              Compare this value with the SHA-256 of the file you downloaded before running it. The same checksum
+              is attached to the GitHub Release as <code>SHA256SUMS.txt</code>.
+            </p>
+          </div>
+
+          <aside class="release-aside" aria-label="Release details and assets">
+            <div>
+              <h3>Release details</h3>
+              <dl class="detail-list">
+                <div class="detail-row">
+                  <dt>Version</dt>
+                  <dd><span data-latest-version>v0.1.0</span></dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Released</dt>
+                  <dd><time datetime="2026-12-31" data-latest-date data-latest-date-attr>31 December 2026</time></dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Platform</dt>
+                  <dd data-latest-platform>Windows 10/11 x64</dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Installer</dt>
+                  <dd><code data-latest-file>Cite-Nodes-0.1.0-x64.exe</code></dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Size</dt>
+                  <dd data-latest-size>171 MB</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div>
+              <h3>Release assets</h3>
+              <ul class="asset-list">
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+                  <span data-latest-file>Cite-Nodes-0.1.0-x64.exe</span>
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+                  <span data-latest-blockmap>Cite-Nodes-0.1.0-x64.exe.blockmap</span>
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+                  <span data-latest-manifest>latest.yml</span>
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+                  <span>SHA256SUMS.txt</span>
+                </li>
+              </ul>
+            </div>
+
+            <a class="btn btn-ghost btn-sm" href="https://github.com/Nekochan666/cite-updater/releases" data-releases-link target="_blank" rel="noopener noreferrer">
+              All releases on GitHub
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>
+              </svg>
+            </a>
+          </aside>
+        </article>
+      </div>
+    </section>
+
+    <section class="install-section" id="install" aria-labelledby="install-title">
+      <div class="container">
+        <div class="block-head">
+          <p class="eyebrow">Install</p>
+          <h2 id="install-title">Install and verify in four steps</h2>
+          <p>
+            Cite Nodes installs per user on Windows 10 or 11 x64. No developer tools, servers or accounts are
+            required.
+          </p>
+        </div>
+
+        <div class="install-grid">
+          <article class="install-step">
+            <span class="step-num">01</span>
+            <h3>Verify the download</h3>
+            <p>Run the PowerShell command below and make sure the hash matches the published SHA-256 exactly.</p>
+          </article>
+          <article class="install-step">
+            <span class="step-num">02</span>
+            <h3>Run the installer</h3>
+            <p>
+              Windows may warn that the publisher is unknown because this Early Access build uses a
+              self-signed certificate rather than a publicly trusted one. Choose the option to keep the file
+              and continue.
+            </p>
+          </article>
+          <article class="install-step">
+            <span class="step-num">03</span>
+            <h3>Open and explore</h3>
+            <p>
+              Launch Cite Nodes from the Start menu, create your local profile and start your 15-day trial. Your
+              first library is created automatically.
+            </p>
+          </article>
+          <article class="install-step">
+            <span class="step-num">04</span>
+            <h3>Use the Word ribbon</h3>
+            <p>
+              The first launch installs the Cite Nodes tab into Windows desktop Word. If Word was already open,
+              restart it to see the ribbon.
+            </p>
+          </article>
+        </div>
+
+        <div class="callout">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="M12 8v4"/><path d="M12 16h.01"/>
+          </svg>
+          <p>
+            <strong>Self-signed Early Access build.</strong> The installer, app executables, bundled DLLs,
+            native addons and Word template VBA project are signed with a self-signed certificate (publisher:
+            Tanay Bag &amp; Rajesh Khatirkar), which Windows does not trust by default, so SmartScreen or an
+            "Unknown publisher" prompt may appear. The installer is safe to inspect with your antivirus tool;
+            checking the SHA-256 above confirms you have the exact file published with this release.
+          </p>
+        </div>
+
+        <div class="verify-card">
+          <h3>Check the installer checksum in PowerShell</h3>
+          <p>
+            Open PowerShell in the folder where you saved the installer, then run:
+          </p>
+          <div class="code-row">
+            <code data-install-command>Get-FileHash .\Cite-Nodes-0.1.0-x64.exe -Algorithm SHA256</code>
+            <button class="copy-btn" type="button" data-copy-text="Get-FileHash .\Cite-Nodes-0.1.0-x64.exe -Algorithm SHA256" data-copy-command aria-label="Copy PowerShell command">
+              <svg class="copy-icon-copy" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>
+              </svg>
+              <svg class="copy-icon-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" hidden>
+                <path d="m5 12.5 4.2 4.2L19 6.9"/>
+              </svg>
+              <span class="copy-label">Copy</span>
+            </button>
+          </div>
+          <p class="hash-compare">
+            <strong>Expected SHA-256:</strong>
+            <span data-latest-sha256>91ff45ce57c75799dac8b213246c60d109e412266bd03a7ba62b3e44c6d6a110</span>
+          </p>
+          <p class="fine-print">
+            In Command Prompt you can use
+            <code data-certutil-command>certutil -hashfile Cite-Nodes-0.1.0-x64.exe SHA256</code> instead. Hashes are not case-sensitive.
+            If the value does not match, delete the download and get the installer again from this page or the
+            GitHub Release.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="history-section" id="history" aria-labelledby="history-title">
+      <div class="container">
+        <div class="block-head">
+          <p class="eyebrow">Version history</p>
+          <h2 id="history-title">Every release, newest first</h2>
+          <p>
+            Release notes, dates and direct downloads for each published build. Your libraries, notes, settings
+            and licence data stay on your device when you update.
+          </p>
+          <p class="release-source" data-release-status role="status">
+            Showing the bundled release snapshot. Live version history loads from GitHub Releases when available.
+          </p>
+        </div>
+
+        <div class="timeline" id="release-history">
+          <article class="release-item" aria-label="Cite Nodes 0.1.0">
+            <div class="release-item-side">
+              <span class="release-version">v0.1.0</span>
+              <time class="release-date" datetime="2026-12-31">31 December 2026</time>
+              <span class="pill pill-latest">Latest</span>
+            </div>
+            <div class="release-item-body">
+              <h3>First Early Access build</h3>
+              <p>
+                The first public Early Access build for Windows 10/11 x64, updated with a graph refresh:
+                shared paper keywords and your own tags form theme-coloured islands, a collapsible right-side
+                dock lists islands and clusters by Title, Author or Abstract, and references are spaced apart
+                with gentle motion, curved links and highway highlights. Selecting an island shows external
+                citations for every reference in it, with curved anchor links and dashed cyan links between
+                citations that share authors, title terms, abstract terms or a journal. A layout regression that
+                could collapse freshly tagged nodes together on returning to the Graph has been fixed. Citation
+                nodes are larger and spread across adaptive rings, typing in the graph search with a reference or
+                cluster in focus narrows its citation cloud by keyword while keeping the cluster selected, and the
+                Add to library action in citation details now works as a single dropdown that files the work directly
+                into a chosen collection. The installer now displays the Cite Nodes Early Access Licence
+                (Version 1.0, effective 31 December 2026) and requires acceptance before installing; the licence
+                permits personal, academic, teaching and non-commercial research use only, prohibits commercial use,
+                copying, redistribution and sharing activation codes, and ties continued access to the device-bound
+                licence-code system after the 15-day trial. The same terms are included as LICENSE.txt in the installed
+                folder and linked from Settings &gt; About as Early Access Terms. Paper
+                keywords are read from the PDF, enriched from OpenAlex with Crossref subject labels as a
+                fallback, and derived from the title and abstract when none are authored; they appear as
+                read-only default keyword chips separate from your own editable tags in a different colour.
+                The redesigned Heatmap adds metric lenses, a daily reading-goal overlay, event markers, a
+                summary strip, richer day details, a local digest with Markdown export and a theme-aware
+                Reading rhythm by weekday chart. Its layout keeps both columns and Activity insights
+                aligned for every selected date, with a steady Day details height and a weekday grid that
+                fits the panel without shifting or clipping. The installer is
+                signed with a self-signed certificate (publisher: Tanay Bag &amp; Rajesh Khatirkar), not a
+                publicly trusted one, so Windows may still show an "Unknown publisher" prompt. Automatic
+                updates check the GitHub Releases feed, but a downloaded update may fail publisher
+                verification because Windows does not trust the self-signed certificate by default. New
+                versions are always listed on the Releases page.
+              </p>
+              <div class="release-item-file">Cite-Nodes-0.1.0-x64.exe <span aria-hidden="true">&middot;</span> 171 MB</div>
+            </div>
+            <div class="release-item-actions">
+              <a class="btn btn-primary btn-sm" href="https://github.com/Nekochan666/cite-updater/releases/latest/download/Cite-Nodes-0.1.0-x64.exe" rel="noopener">Download</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/Nekochan666/cite-updater/releases/tag/v0.1.0" rel="noopener noreferrer" target="_blank">GitHub release</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Cite Nodes home">
+            <img src="assets/img/icon.png" width="34" height="34" alt="">
+            <span class="brand-text">
+              <span class="brand-name">Cite Nodes</span>
+              <span class="brand-sub">local-first research</span>
+            </span>
+          </a>
+          <p>
+            A local-first citation manager and research workspace where the mindmap is the primary surface.
+            Your sources, notes and ideas stay on your device.
+          </p>
+          <span class="pill pill-version" data-latest-version>v0.1.0</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Product</h3>
+          <ul>
+            <li><a href="index.html#why">Why Cite Nodes</a></li>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#tour">Screenshots</a></li>
+            <li><a href="index.html#momentum">Heatmap &amp; challenges</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="terms.html">Early Access Licence</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Releases</h3>
+          <ul>
+            <li><a href="https://github.com/Nekochan666/cite-updater/releases/latest/download/Cite-Nodes-0.1.0-x64.exe" data-download-latest>Download <span data-latest-version>v0.1.0</span></a></li>
+            <li><a href="#history">Version history</a></li>
+            <li><a href="#install">Install &amp; checksums</a></li>
+            <li><a href="https://github.com/Nekochan666/cite-updater/releases" data-releases-link target="_blank" rel="noopener noreferrer">GitHub Releases</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="https://forms.gle/hnWmcHzHrvvT8xgP8" target="_blank" rel="noopener noreferrer">Early Access feedback form</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Tanay Bag &amp; Rajesh Khatirkar. All rights reserved.</p>
+        <p>Cite Nodes is proprietary software in Early Access. Built for researchers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+</body>
+</html>

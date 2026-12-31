@@ -39,41 +39,6 @@ dark and light themes and a themed 404 page.
 | [`sitemap.xml`](sitemap.xml) | Search-engine sitemap |
 | [`robots.txt`](robots.txt) | Search-engine hints |
 
-## Dynamic release data
-
-The website loads live release information from the public GitHub Releases
-API for the separate releases repository `Nekochan666/cite-updater`:
-
-```text
-https://api.github.com/repos/Nekochan666/cite-updater/releases?per_page=30
-```
-
-Drafts are ignored and the remaining releases are sorted newest first. The
-latest version, title, notes, highlights, date, size, checksum, download
-links, asset names and the version history are rendered in the browser from
-that response. Publishing a new release in `cite-updater` makes it appear on
-the site without editing or redeploying this repository.
-
-If GitHub is unreachable, the API is rate-limited, or JavaScript is disabled,
-the site keeps showing the bundled snapshot in
-`assets/js/releases-data.js` and the static HTML. The Releases page shows a
-small status line indicating whether the live list or the bundled snapshot
-is being displayed.
-
-The API request is unauthenticated and only returns public release metadata.
-It is made from the visitor's browser directly to `api.github.com`; no
-cookies, tokens or visitor data are sent. No other third-party network
-request is made at runtime.
-
-For a new release to render cleanly, publish it with:
-
-- Title: `Cite Nodes v<version> - <short title>`
-- Description: the contents of `RELEASE_NOTES.md`, using `## Highlights`,
-  `## Notes`, a `Platform: ...` line and a `SHA-256: ...` line
-- Release assets named `Cite-Nodes-<version>-x64.exe`,
-  `Cite-Nodes-<version>-x64.exe.blockmap`, `latest.yml` and
-  `SHA256SUMS.txt`
-
 ## Preview locally
 
 Open `index.html` directly, or serve this folder:
@@ -105,7 +70,6 @@ assets/
   img/icon.png               App icon used in this README and the site
   img/screenshots/           App screenshots in the dark theme
   img/screenshots/light/     Matching screenshots in the light theme
-MAINTENANCE.md               Detailed upload, release and deployment checklist
 ```
 
 There is no `release/` folder here. Installer binaries, `.blockmap` files,
